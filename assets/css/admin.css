@@ -1,0 +1,139 @@
+.crvw-wrap {
+	max-width: 980px;
+}
+.crvw-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	margin: 12px 0 8px;
+}
+.crvw-header h1 {
+	margin: 0;
+	padding: 0;
+}
+.crvw-subtitle {
+	margin: 4px 0 0;
+	color: #50575e;
+}
+.crvw-version {
+	background: #f0f0f1;
+	border: 1px solid #c3c4c7;
+	border-radius: 999px;
+	padding: 4px 10px;
+	font-size: 12px;
+	color: #2c3338;
+	white-space: nowrap;
+}
+.crvw-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-top: none;
+	padding: 20px 24px;
+}
+.crvw-section-title {
+	margin: 0 0 12px;
+	padding: 0;
+	font-size: 15px;
+}
+.crvw-inline-msg {
+	margin: 12px 0;
+	padding: 10px 14px;
+	border-left: 4px solid #00a32a;
+	background: #fff;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+.crvw-inline-err {
+	border-left-color: #d63638;
+}
+.crvw-panel h4 {
+	margin: 12px 12px 4px;
+	font-size: 13px;
+}
+.crvw-panel .crvw-help {
+	margin: 0 12px 12px;
+}
+.crvw-product-roles {
+	padding: 4px 12px 12px 162px;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+.crvw-role-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 4px 8px;
+	margin: 0 4px 4px 0;
+	font-size: 12px;
+	float: none !important;
+	width: auto !important;
+}
+.crvw-role-chip input[type="checkbox"] {
+	margin: 0;
+}
+.crvw-badge {
+	display: inline-block;
+	padding: 2px 7px;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: 600;
+	margin-right: 4px;
+}
+.crvw-badge-hide {
+	background: #fcf0f1;
+	color: #8a2424;
+	border: 1px solid #f1aeb5;
+}
+.crvw-badge-show {
+	background: #edf5ff;
+	color: #135e96;
+	border: 1px solid #b6d4fe;
+}
+.crvw-badge-allow {
+	background: #edfaef;
+	color: #14532d;
+	border: 1px solid #a3cfbb;
+}
+.crvw-muted {
+	color: #646970;
+}
+.crvw-tester-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+	margin: 12px 0;
+}
+.crvw-test-output {
+	margin-top: 16px;
+	padding: 14px 16px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+.crvw-test-output h3 {
+	margin: 0 0 8px;
+}
+.crvw-pro-list {
+	list-style: disc;
+	margin: 12px 0 20px 20px;
+}
+.crvw-pro-list li {
+	margin-bottom: 6px;
+}
+.crvw-pro-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+.crvw-table td {
+	vertical-align: middle;
+}
+@media (max-width: 782px) {
+	.crvw-product-roles {
+		padding-left: 12px;
+	}
+}
